@@ -1,3 +1,6 @@
+#Namw- Aryan Jaiswal
+#ID - 2025A7PS0067H
+#Email id- f20250067@hyderbad.bits-pilani.ac.in
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -87,4 +90,5 @@ ani = animation.FuncAnimation(fig, update, frames=len(time),
                               init_func=init, blit=True, interval=200)
 
 plt.tight_layout()
+
 plt.show()
